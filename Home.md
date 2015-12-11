@@ -13,9 +13,9 @@ This wiki is meant for tech support and dev team only.
 ## AVL/GPS Data
 * Delta position data is acquired every 15 seconds by LT6
 * This includes the basic string of information such as date/time/location
-* Data is sent to LocTech every 2 minutes and processed by them
-* 
-
+* Data is sent to LocTech every 2 minutes and processed
+* LocTech Record Puller runs every 2 minutes internally, grabs records and compares, inserts any deltas
+* LocTech Location Processor runs following
 
 ## Basic Troubleshooting
 ### Truck Labels
