@@ -2,12 +2,13 @@
 This wiki is meant for tech support and dev team only.
 
 ## Location Technologies Points of Contact (LTI)
-* Eric Cowger (Purchasing/Major concerns/MDC)  816-741-3169 x100
+* Eric Cowger (Purchasing/Major concerns/MDC)  816-741-3169 x100 - ecowger@loctech.com
 * Chris Cowger (Database) 816-741-3169 - ccowger@loctech.com
 * Mike Cowger (Purchasing) 816-741-3169 - mcowger@loctech.com
-* Glenn Courtney (General tech support/electronics/MDC/LT6) 816-741-3169 x111 - gcourtney@loctech.com
+* <b>Glenn Courtney (General tech support/electronics/MDC/LT6) 816-741-3169 x111 - gcourtney@loctech.com
 * Jenny Kimbrell (Database/Reports) 816-741-3169 x116 - jkimbrell@loctech.com
 * Tess Bell (Finance Dept) 816-741-3169 x100 - tbell@loctech.com
+* Fern Tsukada (Database/web services) 816-741-3169 - ftsukada@loctech.com
 
 ## Links
 [AVL Site (Internal)](http://webapps.wsdot.loc/Maintenance/management/WinterOperations/Map.aspx)<br>
