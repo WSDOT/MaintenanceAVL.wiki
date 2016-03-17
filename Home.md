@@ -33,4 +33,14 @@ This wiki is meant for tech support and dev team only.
 ## Basic Troubleshooting
 ### Truck Labels
 Truck Labels under "Modems" need to exactly match "Vendor ID" in AVL internal site
-### 
+### Antenna Fault
+Under current antenna faults occur in two situations.
+
+One is when the GPS antenna is disconnected and there is no current flowing into the low noise amplifier of the GPS antenna.
+
+The second is when the unit is turned on inside of a building or other structure that blocks the GPS signal. This condition must exist for greater than 4 minutes for an error to occur.
+
+We see this commonly when a truck is being worked on in the maintenance area where they key is turned on for extended periods of time.
+If you plot the path of the vehicle around this time it becomes clear that it drives into the shed, then send the fault and the comes out of the shed at a later time.
+So this is a soft fault, not a hard fault.
+So customers usually don't trigger any action directly upon this fault, but instead look at the circumstances and 95% of the time recognize it is a result of the environment and not a real equipment issue.
