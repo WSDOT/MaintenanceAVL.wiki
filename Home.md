@@ -44,3 +44,20 @@ We see this commonly when a truck is being worked on in the maintenance area whe
 If you plot the path of the vehicle around this time it becomes clear that it drives into the shed, then send the fault and the comes out of the shed at a later time.
 So this is a soft fault, not a hard fault.
 So customers usually don't trigger any action directly upon this fault, but instead look at the circumstances and 95% of the time recognize it is a result of the environment and not a real equipment issue.
+
+Monitored Conditions:
+IRL Trucks
+
+Type	        Title	        Indicator	Enabled
+Single Event	Start/Stop	MSG72 (Stop and Start Message)	1
+Single Event	Modem Login	MSG69 Modem Login	1
+Single Event	Fault	MSG5A Fault	1
+Single Event	Inactivity	No Activity Alert/Clear No Activity Alert	1
+Single Event	Engine	Engine On/Off	1
+Single Event	Geofence	GeoFence, Map-based	1
+Single Event	LT Firmware Version	Type51, 5B, 6B, 6C Type Status Message	1
+Single Event	LT Serial Number	Type51, 5B, 6B, 6C Type Status Message	1
+Single Event	Operator	Type51, 5B, 6B, 6C Type Status Message	1
+Boolean	Digital Input 7	Digital	0
+Value	Air Temp	MSG76 Air Temp	1
+Value	Road Temp	MSG76 Road Temp	1
