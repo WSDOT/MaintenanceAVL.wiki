@@ -61,3 +61,19 @@ Single Event	Operator	Type51, 5B, 6B, 6C Type Status Message	1
 Boolean	Digital Input 7	Digital	0
 Value	Air Temp	MSG76 Air Temp	1
 Value	Road Temp	MSG76 Road Temp	1
+
+## Dickey John and Force America Mile Calc
+When an operator selects a rate of 200 lbs/mi the controller will deliver 200 lbs of granular product each linear mile driven. The controller does not know what the spread width is. It is up to the operator to control spinner speed and maintain delivery chute adjustment to spread the material evenly, “wind row it”, or spread it whatever width he or she chooses. If an operator wants to increase width enough to cover two lanes they will have to increase the DJ controller to 400 lbs/mi to achieve 200 lbs/mi (spanning two lanes).
+
+## The Schmidt Stratos Mile Calc
+When an operator selects 200 lbs/mi from the Schmidt controller – it delivers 200 lbs/mi for each mile driven at a programmed lane width (lane-mile). The Schmidt is currently programmed to deliver 140 lbs of granular (70%) and 60 lbs (30%) of liquid pre-wet (5.6 gallons) the combined product weight is 200 lbs. The current lane mile setting for the Schmidt trucks is 1 mile long by 12 feet wide. 
+
+If the operator reduces the spread width to 6 feet then the Schmidt reduces the output to 100 lbs/mi, now 200 lbs will be spread over 2 miles by 6 feet wide. If the operator increases the spread width to 24 feet then the Schmidt will increase the output to 400 lbs/mi, thus 200 lbs is now spread over ½ mile by 24’ feet wide. In both situations the coverage (per sq. ft) is the same as it is when applying 200 lbs/mi 12 feet wide.
+
+The difference between the DJ and Schmidt mile calc is the Schmidt system “knows” how wide the spinner is throwing the material, the Dickey John controller does not.
+
+## Schmidt Notes:
+Spinner height is critical – 16-17 inches from roadway surface to the bottom of the spinner 
+The Schmidt spreader is designed to spread product evenly across a programmed lane mile. 1 mile long by 12 feet wide.
+Think “consistent sq-ft coverage”
+
